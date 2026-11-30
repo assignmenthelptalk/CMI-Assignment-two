@@ -3,11 +3,28 @@ layout: ../../../layouts/UnitPage.astro
 title: "Why study a CMI Level 5 Diploma"
 description: "Why study a CMI Level 5 Diploma? What it covers, how it compares with a degree, study hours, cost and the Chartered Manager fast-track route."
 canonical: "https://www.cmiassignmenthelp.uk.com/guides/why-study-a-cmi-level-5-diploma/"
+headerImage: "/images/headers/why-study-a-cmi-level-5-diploma.webp"
+headerImageAlt: "Why study a CMI Level 5 Diploma — Level 5 highlighted on the ladder of CMI levels 3 to 7"
 ---
 
 # Why study a CMI Level 5 Diploma
 
 Study it if you want to prove you can manage people at middle management level. CMI Level 5 can improve your employability, support career progression and show leadership competence. The Diploma is the biggest size, at 370 study hours and 37 credits. It is also the only size that meets the fast-track route to Chartered Manager status, when you finish within five years and have three years in a management role. You get free CMI membership while studying, tutor support, and a choice of classroom, online or onsite learning. The course is practical, with written assignments and projects instead of exams. Speak to a course adviser before you enrol to check that the Diploma suits your job and goals.
+
+<nav aria-label="Table of contents">
+
+**In this guide**
+
+1. [Is CMI Level 5 equivalent to a degree?](#is-cmi-level-5-equivalent-to-a-degree)
+2. [Is Level 5 equivalent to Diploma?](#is-level-5-equivalent-to-diploma)
+3. [What does the CMI Level 5 qualification mean?](#what-does-the-cmi-level-5-qualification-mean)
+4. [How much does it cost to complete the CMI Level 5 course?](#how-much-does-it-cost-to-complete-the-cmi-level-5-course)
+5. [What does CMI stand for?](#what-does-cmi-stand-for)
+6. [What is a CMI qualification?](#what-is-a-cmi-qualification)
+7. [What is the purpose of CMI?](#what-is-the-purpose-of-cmi)
+8. [What is the full form of CMI?](#what-is-the-full-form-of-cmi)
+
+</nav>
 
 ## Is CMI Level 5 equivalent to a degree?
 
