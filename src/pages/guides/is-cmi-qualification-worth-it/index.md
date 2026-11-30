@@ -21,7 +21,7 @@ For senior managers whose employer is paying, or who want the Chartered Manager 
 - your role is at the senior level CMI describes: Senior Manager, Regional Manager, Specialist Manager, Director or CEO;
 - you want strategic-leadership development without a full-time MBA.
 
-It is less worth paying for yourself if your goal is international recognition, or if your sector rewards portfolio and technical expertise over formal qualifications. Level 7 is also heavier work than Level 5 because the criteria ask you to question and test evidence rather than only weigh it. See [CMI Level 5 vs Level 7](https://www.cmiassignmenthelp.uk.com/guides/cmi-level-5-vs-level-7/) for the comparison, and [CMI Level 7 assignment help](https://www.cmiassignmenthelp.uk.com/cmi-level-7-assignment-help/) if you are already enrolled.
+It is less worth paying for yourself if your goal is international recognition, or if your sector rewards portfolio and technical expertise over formal qualifications. Level 7 is also heavier work than Level 5 because the criteria ask you to question and test evidence rather than only weigh it. See [CMI Level 5 vs Level 7](https://www.cmiassignmenthelp.uk.com/guides/cmi-level-5-vs-level-7/) for the comparison, and [CMI Qualifications for NHS Managers](https://www.cmiassignmenthelp.uk.com/guides/nhs-management-cmi-qualifications/) if you work in health and care.
 
 ## What the Evidence Shows
 
