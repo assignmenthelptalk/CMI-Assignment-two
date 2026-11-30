@@ -21,7 +21,7 @@ For senior managers whose employer is paying, or who want the Chartered Manager 
 - your role is at the senior level CMI describes: Senior Manager, Regional Manager, Specialist Manager, Director or CEO;
 - you want strategic-leadership development without a full-time MBA.
 
-It is less worth paying for yourself if your goal is international recognition, or if your sector rewards portfolio and technical expertise over formal qualifications. Level 7 is also heavier work than Level 5 because the criteria ask you to question and test evidence rather than only weigh it. See [CMI Level 5 vs Level 7](https://www.cmiassignmenthelp.uk.com/guides/cmi-level-5-vs-level-7/) for the comparison, and [CMI Level 7 assignment help](https://www.cmiassignmenthelp.uk.com/cmi-level-7-assignment-help/) if you are already enrolled.
+It is less worth paying for yourself if your goal is international recognition, or if your sector rewards portfolio and technical expertise over formal qualifications. Level 7 is also heavier work than Level 5 because the criteria ask you to question and test evidence rather than only weigh it. See [CMI Level 5 vs Level 7](https://www.cmiassignmenthelp.uk.com/guides/cmi-level-5-vs-level-7/) for the comparison, and [CMI Qualifications for NHS Managers](https://www.cmiassignmenthelp.uk.com/guides/nhs-management-cmi-qualifications/) if you work in health and care.
 
 ## What the Evidence Shows
 
@@ -142,17 +142,10 @@ Send your unit brief, level and deadline via WhatsApp. A quote is returned, and 
 
 ## CMI Assignment Help — Supporting Your Qualification Journey
 
-- [CMI Assignment Writing Service](https://www.cmiassignmenthelp.uk.com/cmi-assignment-writing-service/), all levels and units
-
-The [Chartered Management Institute](https://www.managers.org.uk/qualifications/) publishes research and career information for qualified managers and leaders.
+The Chartered Management Institute publishes research and career information for qualified managers and leaders.
 
 ## Related CMI Guides
 
 More guides that connect to this topic:
 
 - [CMI Membership: ACMI, MCMI and FCMI](https://www.cmiassignmenthelp.uk.com/guides/cmi-membership-levels-acmi-mcmi-fcmi/)
-- [CMI Level 5 vs Level 7](https://www.cmiassignmenthelp.uk.com/guides/cmi-level-5-vs-level-7/)
-- [CMI Qualification Levels Explained](https://www.cmiassignmenthelp.uk.com/guides/cmi-qualification-levels-explained/)
-- [CMI Qualifications for NHS Managers](https://www.cmiassignmenthelp.uk.com/guides/nhs-management-cmi-qualifications/)
-
-[WhatsApp for CMI Assignment Help](https://wa.me/447916696894?text=Hi%2C%20I%20need%20help%20with%20my%20CMI%20assignment)
