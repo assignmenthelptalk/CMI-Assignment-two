@@ -31,7 +31,7 @@ CMI stands for the Chartered Management Institute. It is a professional body wit
 
 ## What is a CMI qualification?
 
-A CMI qualification is a management and leadership award from the Chartered Management Institute. The range runs from first-line team leader to senior manager, with Levels 3, 4 and 5 offered and three qualifications at each level. Level 3 suits first-line managers, Level 5 middle managers and Level 7 senior leaders. Each comes in sizes such as Award, Certificate and Diploma, based on study hours. They are practical and assessed mainly through written assignments and projects. You can study in a classroom, online with a tutor, online at your own pace or onsite with your team. Learners get tutor support and free CMI membership. Higher Diploma sizes can lead towards Chartered Manager status.
+A CMI qualification is a management and leadership award from the Chartered Management Institute. Qualifications run from Level 2 to Level 8, from team leader to senior leader. Level 3 suits first-line managers, Level 5 middle managers and Level 7 senior leaders. Each level comes in sizes such as Award, Certificate and Diploma, based on study hours. They are practical and assessed mainly through written assignments and projects. You can study in a classroom, online with a tutor, online at your own pace or onsite with your team. Learners get tutor support and free CMI membership. A Level 5 or Level 6 Diploma can lead to Chartered Manager status through the fast-track route.
 
 ## What is the purpose of CMI?
 
