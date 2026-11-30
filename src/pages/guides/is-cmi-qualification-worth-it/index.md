@@ -142,17 +142,10 @@ Send your unit brief, level and deadline via WhatsApp. A quote is returned, and 
 
 ## CMI Assignment Help — Supporting Your Qualification Journey
 
-- [CMI Assignment Writing Service](https://www.cmiassignmenthelp.uk.com/cmi-assignment-writing-service/), all levels and units
-
-The [Chartered Management Institute](https://www.managers.org.uk/qualifications/) publishes research and career information for qualified managers and leaders.
+The Chartered Management Institute publishes research and career information for qualified managers and leaders.
 
 ## Related CMI Guides
 
 More guides that connect to this topic:
 
 - [CMI Membership: ACMI, MCMI and FCMI](https://www.cmiassignmenthelp.uk.com/guides/cmi-membership-levels-acmi-mcmi-fcmi/)
-- [CMI Level 5 vs Level 7](https://www.cmiassignmenthelp.uk.com/guides/cmi-level-5-vs-level-7/)
-- [CMI Qualification Levels Explained](https://www.cmiassignmenthelp.uk.com/guides/cmi-qualification-levels-explained/)
-- [CMI Qualifications for NHS Managers](https://www.cmiassignmenthelp.uk.com/guides/nhs-management-cmi-qualifications/)
-
-[WhatsApp for CMI Assignment Help](https://wa.me/447916696894?text=Hi%2C%20I%20need%20help%20with%20my%20CMI%20assignment)
