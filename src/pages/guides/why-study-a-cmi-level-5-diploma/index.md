@@ -23,7 +23,7 @@ CMI Level 5 is a management and leadership qualification for current or aspiring
 
 ## How much does it cost to complete the CMI Level 5 course?
 
-CMI Level 5 has no single public price. Training centres give fees as a written quote, and the cost depends on what you choose. First compare the three sizes: Award (40 study hours), Certificate (130 hours) and Diploma (370 hours). Then pick a study mode: classroom, online instructor-led, online self-paced or onsite for teams. The Diploma takes about 46 weeks at eight hours of study a week. Tutor support is included, and learners get free CMI membership while studying. For a real price, contact a CMI accredited centre and ask for a written quote for your chosen size and study mode.
+CMI Level 5 has no single public price. Training centres give fees as a written quote, and the cost depends on what you choose. First compare the three sizes: Award (40 study hours), Certificate (130 hours) and Diploma (370 hours). Then pick a study mode: classroom, online instructor-led, online self-paced or onsite for teams. The Diploma takes about 46 weeks at eight hours of study a week. Tutor support is included, and learners get free CMI membership while studying. For a real price, contact a CMI accredited centre and ask for a written quote for your chosen size and study mode. To judge whether that cost is worth paying, see [Is a CMI qualification worth it](https://www.cmiassignmenthelp.uk.com/guides/is-cmi-qualification-worth-it/).
 
 ## What does CMI stand for?
 
@@ -35,7 +35,7 @@ A CMI qualification is a management and leadership award from the Chartered Mana
 
 ## What is the purpose of CMI?
 
-CMI is a chartered professional body for managers. It sets a recognised standard for management and leadership by awarding qualifications from Level 2 to Level 8, and it gives managers a way to prove their skills. Its main advantage is a direct route to Chartered Manager status, its highest manager status. There are two routes. The fast-track route needs a Level 5 or 6 Diploma completed in the last five years, plus three years in a management role. The full assessment route needs a management, business or leadership degree plus three years in management, or five years of management experience without a degree. CMI also gives learners free membership while they study.
+CMI is a chartered professional body for managers. It sets a recognised standard for management and leadership by awarding qualifications from Level 2 to Level 8, and it gives managers a way to prove their skills. Its main advantage is a direct route to Chartered Manager status, its highest manager status. There are two routes. The fast-track route needs a Level 5 or 6 Diploma completed in the last five years, plus three years in a management role. The full assessment route needs a management, business or leadership degree plus three years in management, or five years of management experience without a degree. CMI also gives learners free membership while they study. For how the membership grades work, see [CMI membership: ACMI, MCMI and FCMI](https://www.cmiassignmenthelp.uk.com/guides/cmi-membership-levels-acmi-mcmi-fcmi/).
 
 ## What is the full form of CMI?
 
