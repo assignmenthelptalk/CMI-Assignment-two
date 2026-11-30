@@ -24,7 +24,7 @@ canonical: "https://www.cmiassignmenthelp.uk.com/guides/why-study-a-cmi-level-5-
 
 # Why study a CMI Level 5 Diploma
 
-Study it if you want to prove you can manage people at middle management level. CMI Level 5 can improve your employability, support career progression and show leadership competence. The Diploma is the biggest size, at 370 study hours and 37 credits. It is also the only size that meets the fast-track route to Chartered Manager status, when you finish within five years and have three years in a management role. You get free CMI membership while studying, tutor support, and a choice of classroom, online or onsite learning. The course is practical, with written assignments and projects instead of exams. Speak to a course adviser before you enrol to check that the Diploma suits your job and goals.
+Study CMI Level 5 Diploma if you want to prove you can manage people at middle management level. CMI Level 5 can improve your employability, support career progression and show leadership competence. The Diploma is the biggest size, at 370 study hours and 37 credits. It is also the only size that meets the fast-track route to Chartered Manager status, when you finish within five years and have three years in a management role. You get free CMI membership while studying, tutor support, and a choice of classroom, online or onsite learning. The course is practical, with written assignments and projects instead of exams. Speak to a course adviser before you enrol to check that the Diploma suits your job and goals.
 
 ## Is CMI Level 5 equivalent to a degree?
 
